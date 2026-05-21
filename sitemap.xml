@@ -2,10 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url>
          <loc>https://ezhidzee.github.io/ITMO_ICT_WebDevelopment_tools_2025-2026/lab_1/</loc>
-         <lastmod>2026-05-11</lastmod>
+         <lastmod>2026-05-21</lastmod>
     </url>
     <url>
          <loc>https://ezhidzee.github.io/ITMO_ICT_WebDevelopment_tools_2025-2026/lab_2/</loc>
-         <lastmod>2026-05-11</lastmod>
+         <lastmod>2026-05-21</lastmod>
+    </url>
+    <url>
+         <loc>https://ezhidzee.github.io/ITMO_ICT_WebDevelopment_tools_2025-2026/lab_3/</loc>
+         <lastmod>2026-05-21</lastmod>
     </url>
 </urlset>
